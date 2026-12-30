@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "Brass Alchemist",
+  "genre": "arcade",
+  "dimension": "2d",
+  "distribution": "web",
+  "profile": "phaser4",
+  "profilePath": "profiles/phaser4.json",
+  "modeling": "manual-store",
+  "modelingBackend": "manual",
+  "audio": "procedural-audio",
+  "video": "in-engine-cinematic",
+  "funMode": "viral-mechanic",
+  "worldSource": "fictional-handcrafted",
+  "multiview": false,
+  "commercial": true,
+  "targetRegions": [
+    "KR",
+    "GLOBAL"
+  ],
+  "safetyGuards": {
+    "kill_plane": true,
+    "unstuck_rescue": true,
+    "boundary_wall": true,
+    "fixed_timestep": true,
+    "save_atomicity": true,
+    "input_debounce": true,
+    "ios_vram_guard": true,
+    "webaudio_resume_on_gesture": true,
+    "zero_gc_hot_loop": true
+  },
+  "optimizationStage": {
+    "enabled": false,
+    "note": "Uses the phaser4 2D web budget and verification profile with a lean native Canvas2D 60Hz renderer (no unused framework overhead). Single-table alchemical pinball board loaded whole at boot with zero chunk streaming or crowd simulation.",
+    "chunkStreaming": false,
+    "chunkSizeMeters": 0,
+    "preloadAheadSeconds": 0,
+    "preloadAheadMaxMeters": 0,
+    "maxShaderMsPerFrame": 2.0,
+    "maxUploadMbPerFrame": 0,
+    "releaseCpuBuffersAfterUpload": false,
+    "atomicChunkSwap": false,
+    "crowdInstancing": false,
+    "expectedNpcCount": 0,
+    "zeroAllocRegressionGate": false
+  }
+}

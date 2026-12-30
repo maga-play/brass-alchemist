@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "mechanics-only",
+  "note": "Non-narrative viral-mechanic project: core fun is validated by Gate F (design/fun-spec.json) instead of RPG Quest DAG.",
+  "facts": {},
+  "npcs": [],
+  "quests": []
+}

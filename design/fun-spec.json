@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "funMode": "viral-mechanic",
+  "genre": "arcade",
+  "ideaFormula": "You are an antique workshop alchemist firing glossy alchemical orbs from a brass cannon into a velvet pegboard with 1-2 inputs (aim/fire + mid-flight Nudge Pulse), chaining ricochets, bomb vials, split prisms, and Balatro-style relics to shatter every Crimson Philosopher Core before your orbs run out.",
+  "silent10sHook": "A silent 10-second clip shows a gleaming brass cannon aiming a dotted bank-shot trajectory across a candlelit emerald velvet table, launching an orb into spinning brass gears, exploding bomb vials, splitting into multiball, triggering slow-motion fever on the last Crimson Core, or falling inches past the gliding Golden Crucible.",
+  "coreInputs": [
+    "aim_and_fire",
+    "midflight_nudge_pulse"
+  ],
+  "tactilePrimitive": "precision_timing",
+  "diegeticLossVisual": "Remaining orbs are displayed physically as glass orbs nestled in the brass loader rack, Crimson Cores visibly shatter into faceted shards on the emerald baize, armored locks crack in half on hit 1, and missing the gliding Golden Crucible drops the orb into the dark brass trough with an exact remaining-core near-miss ledger stamp.",
+  "nearMissMetric": "Exact remaining Crimson Cores on failure (e.g., 'Only 1 Crimson Core left on Table III!') or final combo score and remaining orbs on clear.",
+  "failureComedyHook": "A single bank shot into a Split Prism + Bomb Vial erupts into a 3-ball musical chain avalanche, while watching the final orb lip-out off the rim of the Golden Crucible by millimeters creates an instant 'one more try' moment.",
+  "escalationBeats": [
+    {
+      "atSec": 8,
+      "change": "Crucible glides 18% faster and an Arcane Gold Bonus Peg awakens on the felt for double shot points"
+    },
+    {
+      "atSec": 18,
+      "change": "Alchemical Overcharge activates: bumper impulse rises 12% and combo multiplier climbs faster"
+    },
+    {
+      "atSec": 30,
+      "change": "Fever Pressure ignites: edge candlelight flares, crucible tempo peaks, and every Crimson Core awards +50% Fever bonus"
+    }
+  ],
+  "stageLadder": [
+    {
+      "stage": 1,
+      "name": "Apprentice's Alcove",
+      "difficulty": "Lv.1",
+      "newMechanic": "Open crescent of 8 Crimson Cores, 2 spinning Brass Bumper Gears, and generous Golden Crucible (design target: ~80-90% first-try clear)"
+    },
+    {
+      "stage": 2,
+      "name": "Clockwork Foundry",
+      "difficulty": "Lv.2",
+      "newMechanic": "Central bumper triangle plus Volatile Bomb Vials tucked behind pegs for bank-shot chain detonations"
+    },
+    {
+      "stage": 3,
+      "name": "Prism Cathedral",
+      "difficulty": "Lv.3",
+      "newMechanic": "Twin Arcane Split Prisms and jewel chutes unleashing 2x-3x multiball combo avalanches"
+    },
+    {
+      "stage": 4,
+      "name": "Grand Philosopher's Vault",
+      "difficulty": "Lv.4",
+      "newMechanic": "Oscillating Brass Pendulum Gate, 2-hit Armored Lead Locks, Bomb Vials, Prisms, and 12 Crimson Cores"
+    }
+  ],
+  "uiDesignDiscipline": {
+    "noEmojiIcons": true,
+    "noGradientButtons": true,
+    "neutralChrome": true,
+    "canvasVisibleOnStart": true,
+    "diegeticCuesFirst": true
+  },
+  "shareArtifact": {
+    "instantRetrySec": 0.2,
+    "resultLineTemplate": "Brass Alchemist — Table {{STAGE}} ({{SCORE}} pts, {{RELICS}} relics)! Beat my seed: {{CHALLENGE_URL}}",
+    "shareCardPng": true,
+    "challengeUrl": true,
+    "inAppBrowserSwipeGuard": true
+  },
+  "seedAndGhost": {
+    "dailySeedUtc": true,
+    "keyedDeterministicRng": true,
+    "urlGhostReplay": true
+  },
+  "socialLoop": {
+    "phase1": "solo_daily_seed_share_card",
+    "phase2": "async_url_ghost_challenge",
+    "phase3": "1v1_durable_object_with_ai_backfill_5s_12s"
+  }
+}

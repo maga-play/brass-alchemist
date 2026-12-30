@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "compatibleWith": "openmodeling-batch-v1",
+  "commercial": true,
+  "targetRegions": [
+    "KR",
+    "GLOBAL"
+  ],
+  "targetProfile": "phaser4",
+  "modelingStrategy": "manual-store",
+  "defaults": {
+    "format": ".png",
+    "pivot": "center",
+    "coordinateSystem": "2d_screen_px",
+    "generator": "codex-cli-image"
+  },
+  "note": "Single-anchor i2i art suite: 1 approved master style anchor (bg-alchemist-desk.jpg) and 3 transparent UI craft frames derived via single-anchor edit_image, palette-optimized to 0.70 MB total. All active orbs, faceted pegs, spinning gears, lightning arcs, and particles render crisply on 60Hz Canvas2D.",
+  "assets": [
+    {
+      "id": "bg_alchemist_desk",
+      "name": "Victorian Alchemist Brass & Emerald Baize Desk Backdrop (Style Anchor)",
+      "category": "background",
+      "pipeline": "i2i-sprite",
+      "generator": "codex-cli-image",
+      "source": "single-anchor master backdrop generated via media.generate_image",
+      "license": "Commercial-Generated",
+      "format": ".jpg",
+      "fileSizeMb": 0.36,
+      "triangles": 0,
+      "drawCalls": 1,
+      "texturePx": 1600,
+      "dimensions": [1600, 900],
+      "fallbackProcedural": "canvas_emerald_brass_table_proxy",
+      "outputPath": "starter/public/art/bg-alchemist-desk.jpg"
+    },
+    {
+      "id": "ui_btn_brass",
+      "name": "Engraved Antique Brass Plaque Button Frame",
+      "category": "ui",
+      "pipeline": "i2i-sprite",
+      "generator": "codex-cli-image",
+      "source": "derived via single-anchor media.edit_image from bg_alchemist_desk",
+      "license": "Commercial-Generated",
+      "format": ".png",
+      "fileSizeMb": 0.06,
+      "triangles": 0,
+      "drawCalls": 0,
+      "texturePx": 560,
+      "dimensions": [560, 186],
+      "fallbackProcedural": "css_brass_plaque_border",
+      "outputPath": "starter/public/art/ui-btn-brass.png"
+    },
+    {
+      "id": "ui_btn_crimson",
+      "name": "Ruby Crimson Enamel & Brass Primary CTA Frame",
+      "category": "ui",
+      "pipeline": "i2i-sprite",
+      "generator": "codex-cli-image",
+      "source": "derived via single-anchor media.edit_image from bg_alchemist_desk",
+      "license": "Commercial-Generated",
+      "format": ".png",
+      "fileSizeMb": 0.05,
+      "triangles": 0,
+      "drawCalls": 0,
+      "texturePx": 560,
+      "dimensions": [560, 186],
+      "fallbackProcedural": "css_crimson_enamel_border",
+      "outputPath": "starter/public/art/ui-btn-crimson.png"
+    },
+    {
+      "id": "ui_parchment_panel",
+      "name": "Deckled Alchemist Parchment Ledger Sheet Frame",
+      "category": "ui",
+      "pipeline": "i2i-sprite",
+      "generator": "codex-cli-image",
+      "source": "derived via single-anchor media.edit_image from bg_alchemist_desk",
+      "license": "Commercial-Generated",
+      "format": ".png",
+      "fileSizeMb": 0.23,
+      "triangles": 0,
+      "drawCalls": 0,
+      "texturePx": 700,
+      "dimensions": [560, 700],
+      "fallbackProcedural": "css_aged_parchment_frame",
+      "outputPath": "starter/public/art/ui-parchment-panel.png"
+    }
+  ]
+}

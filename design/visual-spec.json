@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "approved",
+  "directionDoc": "design/design-direction.md",
+  "coreVerb": "Aim a hand-engraved brass alchemical cannon, fire glossy orbs into a velvet-and-brass pegboard, and time mid-flight Nudge pulses to chain-shatter every Crimson Philosopher Core.",
+  "habitVersionRejected": "Rejected neon-on-black arcade circles, flat CSS rounded SaaS modals, emoji HUD pills, and squished 5-column mobile buttons in favor of a single-anchor painted Venetian alchemist's desk, hand-engraved brass & crimson enamel plaques, deckled parchment ledgers, and distinct geometric silhouettes for every peg type.",
+  "valueTargets": {
+    "playerVsGroundMinDeltaL": 38,
+    "hazardVsGroundMinDeltaL": 35
+  },
+  "stateRhythm": {
+    "aftermathHoldMs": 320,
+    "retryAcceptedDuringAftermath": true,
+    "reduceMotionToggle": true,
+    "maxFullScreenFlashesPerSec": 2
+  },
+  "hazards": [
+    {
+      "id": "crimson_philosopher_core",
+      "channels": ["color", "shape", "value", "motion", "audio"]
+    },
+    {
+      "id": "volatile_bomb_vial",
+      "channels": ["color", "shape", "value", "motion", "audio"]
+    },
+    {
+      "id": "armored_lead_lock",
+      "channels": ["color", "shape", "value", "motion", "audio"]
+    },
+    {
+      "id": "brass_pendulum_gate",
+      "channels": ["color", "shape", "value", "motion", "audio"]
+    }
+  ],
+  "informationTable": [
+    {
+      "item": "remaining_orbs_and_combo_charge",
+      "layer": "diegetic",
+      "backupChannel": "non-diegetic"
+    },
+    {
+      "item": "aim_trajectory_and_bounce_preview",
+      "layer": "spatial",
+      "backupChannel": "audio"
+    },
+    {
+      "item": "table_score_relics_and_controls",
+      "layer": "non-diegetic",
+      "backupChannel": "keyboard_aria"
+    }
+  ],
+  "uiHygiene": {
+    "noEmojiButtonIcons": true,
+    "noWebAppChrome": true,
+    "buttonCraft": "Single-anchor i2i hand-engraved brushed antique brass plaques (ui-btn-brass.png), deep ruby-crimson enamel CTA plates (ui-btn-crimson.png), and deckled aged parchment ledger sheets (ui-parchment-panel.png) mounted on isolated ::before layers so EN/KO typography stays crisp with >=44px touch targets."
+  }
+}

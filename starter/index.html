@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <link rel="icon" href="data:," />
+    <title>Brass Alchemist — Clockwork Pinball Roguelite</title>
+    <style>
+      .brass-tool-btn::before,
+      .plaque-btn.brass::before {
+        background-image: url('./art/ui-btn-brass.png');
+      }
+      .plaque-btn.crimson::before {
+        background-image: url('./art/ui-btn-crimson.png');
+      }
+      .ledger-sheet::before {
+        background-image: url('./art/ui-parchment-panel.png');
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game-canvas" aria-label="Brass Alchemist pinball table canvas"></canvas>
+
+    <!-- Engraved Brass Top HUD -->
+    <aside class="hud-bar" id="hud-bar" aria-live="polite">
+      <div class="hud-stat">
+        <span class="hud-stat-label" id="lbl-cores">CORES</span>
+        <span class="hud-stat-val cores" id="val-cores">8</span>
+      </div>
+      <div class="hud-stat">
+        <span class="hud-stat-label" id="lbl-orbs">ORBS</span>
+        <span class="hud-stat-val" id="val-orbs">10</span>
+      </div>
+      <div class="hud-stat">
+        <span class="hud-stat-label" id="lbl-score">SCORE</span>
+        <span class="hud-stat-val" id="val-score">0</span>
+      </div>
+      <div class="hud-stat">
+        <span class="hud-stat-label" id="lbl-mult">MULT</span>
+        <span class="hud-stat-val mult" id="val-mult">x1</span>
+      </div>
+    </aside>
+
+    <!-- Owned Relics Strip -->
+    <div class="relic-strip" id="relic-strip" aria-label="Owned relics"></div>
+
+    <!-- Top-Right Antique Brass Utility Controls -->
+    <div class="top-tools">
+      <button type="button" class="brass-tool-btn" id="btn-lang" aria-label="Toggle language">KO</button>
+      <button type="button" class="brass-tool-btn" id="btn-sfx" aria-label="Toggle sound">SFX</button>
+      <button type="button" class="brass-tool-btn" id="btn-pause" aria-label="Pause workshop">II</button>
+    </div>
+
+    <!-- Escalation / Fever Callout Banner -->
+    <div class="fever-banner" id="fever-banner" hidden>PHILOSOPHER FEVER!</div>
+
+    <!-- Bottom Tactile Brass Action Dock -->
+    <div class="action-dock" id="action-dock" hidden>
+      <button type="button" class="plaque-btn crimson" id="btn-fire">FIRE ORB [SPACE]</button>
+    </div>
+
+    <!-- Deckled Parchment Ledger Overlay (Title / Relic Draft / Pause / Result) -->
+    <div class="ledger-backdrop" id="ledger-overlay">
+      <div class="ledger-sheet" role="dialog" aria-modal="true" aria-labelledby="ledger-title">
+        <div class="ledger-kicker" id="ledger-kicker">ALCHEMIST LEDGER</div>
+        <h1 class="ledger-title" id="ledger-title">BRASS ALCHEMIST</h1>
+        <p class="ledger-sub" id="ledger-sub">Clockwork Pinball Roguelite</p>
+
+        <div id="result-block" hidden>
+          <div class="result-stamp" id="result-stamp">PHILOSOPHER MASTERPIECE</div>
+          <p class="table-desc" id="result-banner"></p>
+          <div class="result-grid">
+            <div class="result-cell">
+              <span id="res-lbl-score">SCORE</span>
+              <strong id="res-val-score">0</strong>
+            </div>
+            <div class="result-cell">
+              <span id="res-lbl-combo">PEAK COMBO</span>
+              <strong id="res-val-combo">0</strong>
+            </div>
+            <div class="result-cell">
+              <span id="res-lbl-relics">RELICS</span>
+              <strong id="res-val-relics">0</strong>
+            </div>
+            <div class="result-cell">
+              <span id="res-lbl-table">TABLE</span>
+              <strong id="res-val-table">1/4</strong>
+            </div>
+          </div>
+        </div>
+
+        <div id="title-stage-block">
+          <div class="table-grid" id="table-grid" role="tablist" aria-label="Select alchemy table"></div>
+          <p class="table-desc" id="table-desc"></p>
+        </div>
+
+        <div id="draft-block" hidden>
+          <div class="draft-list" id="draft-list"></div>
+        </div>
+
+        <div class="overlay-actions" id="overlay-actions">
+          <button type="button" class="plaque-btn crimson" id="btn-primary">BEGIN ALCHEMY</button>
+          <div class="overlay-row">
+            <button type="button" class="plaque-btn brass" id="btn-share" hidden>COPY SEED LINK</button>
+            <button type="button" class="plaque-btn brass" id="btn-motion">MOTION: FULL</button>
+          </div>
+        </div>
+
+        <div class="ledger-footer" id="controls-hint">
+          Aim: Mouse/Drag or ←/→ · Fire / Mid-flight Nudge: Click or SPACE · Retry: R
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

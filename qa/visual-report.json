@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.4.0",
+  "status": "PASS",
+  "reason": null,
+  "message": null,
+  "targetUrl": "starter/dist",
+  "externalUrl": false,
+  "httpStatus": 200,
+  "gameDetected": {
+    "canvas": true,
+    "diagnostics": true,
+    "qaHook": true
+  },
+  "distStale": false,
+  "buildContentSha256": "43456f9cda0b7982514230a9d6cd3dd11d0883e257d99637139a3cdd5985dc3e",
+  "probeSha256": "4ee2da50296b07c8b8cc5cb64b8b08970801951c5b3a52204f48ba9c6f0164a9",
+  "browserUsed": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "rendererString": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+  "rendererType": "hardware",
+  "frameTimeGateExempt": false,
+  "hudClipped": false,
+  "desktop": {
+    "vw": 1440,
+    "vh": 900,
+    "clipped": []
+  },
+  "mobile": {
+    "vw": 390,
+    "vh": 844,
+    "clipped": []
+  },
+  "consoleErrors": [],
+  "pageExceptions": [],
+  "webgpuErrors": [],
+  "diagnostics": {
+    "profile": "phaser4",
+    "status": "title",
+    "drawCalls": 45
+  },
+  "liveness": {
+    "sampleMs": 303,
+    "rafFrames": 18,
+    "ticksDelta": 0,
+    "drawCalls": 45,
+    "status": "title",
+    "paused": false,
+    "offscreenCanvas": false
+  },
+  "playLoop": {
+    "started": true,
+    "startMethod": "hook",
+    "inputSent": true,
+    "inputs": [
+      "Space",
+      "ArrowRight",
+      "KeyD"
+    ],
+    "qaHook": true,
+    "ticksDelta": 56,
+    "rafDelta": 51,
+    "sampleMs": 929,
+    "offscreenCanvas": false,
+    "offscreenCanvasChanged": null,
+    "retryTested": true,
+    "retryOk": true,
+    "pauseTested": false,
+    "pauseOk": null,
+    "statusBefore": "title",
+    "statusAfter": "playing",
+    "hookErrors": []
+  },
+  "frameStats": {
+    "width": 1440,
+    "height": 900,
+    "sampledPixels": 81000,
+    "distinctBuckets": 297,
+    "lumaStdDev": 64.57
+  },
+  "canvasBlankCheck": {
+    "checked": true,
+    "blank": false,
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 900
+    },
+    "width": 1440,
+    "height": 900,
+    "sampledPixels": 81000,
+    "distinctBuckets": 478,
+    "lumaStdDev": 40.25
+  },
+  "evidenceHashes": {
+    "qa/captures/desktop-1440.png": "3f544f577770fb639ea05b21480cbda09b9c4a1096fa8c452574647b13c3034c",
+    "qa/captures/mobile-390.png": "0a87a5f6752db83d5f953e15d0d5a9d40360a48fe63d7f1038596a4313e5273c",
+    "qa/captures/gameplay-1440.png": "f315fa66e8c16297d65b17f65d39c30a739fce9069d6ea99a178c334794e97b8",
+    "qa/captures/canvas-1440.png": "0d99065387ed92c0495427661092bfe706500f4e9494c6f4f8d057047956c879"
+  },
+  "humanVisualSignOff": "pending"
+}

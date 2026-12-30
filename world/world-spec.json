@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "worldId": "brass_alchemist_table",
+  "topology": "linear",
+  "worldSource": "fictional-handcrafted",
+  "coordinates": {
+    "handedness": "2d-screen",
+    "upAxis": "-Y",
+    "forwardAxis": "+X",
+    "unitName": "meter",
+    "unitMeters": 1.0,
+    "pixelsPerMeter": 64
+  },
+  "bounds": {
+    "minX": 0.0,
+    "maxX": 14.0,
+    "minY": 0.0,
+    "maxY": 11.0,
+    "minZ": -1.0,
+    "maxZ": 1.0,
+    "marginMeters": 0.5
+  },
+  "streaming": {
+    "chunkSizeMeters": 64,
+    "preloadAheadMeters": 0,
+    "atomicSwap": true,
+    "uploadBudgetMbPerFrame": 2.0,
+    "shaderBudgetMsPerFrame": 2.0
+  },
+  "terrain": {
+    "gridStepMeters": 1.0,
+    "maxSlopeDeg": 45.0,
+    "killPlaneY": -12.5,
+    "rescueOffsetY": 0.5
+  },
+  "zones": [
+    {
+      "id": "zone_table_alcove",
+      "name": "Table I — Apprentice's Alcove",
+      "pacing": "calm",
+      "sightlineLandmark": "brass_cannon_mount",
+      "center": [7.0, 5.5, 0.0],
+      "radius": 6.0
+    },
+    {
+      "id": "zone_table_vault",
+      "name": "Table IV — Grand Philosopher's Vault",
+      "pacing": "peak",
+      "sightlineLandmark": "golden_crucible_rail",
+      "center": [7.0, 5.5, 0.0],
+      "radius": 6.0
+    }
+  ],
+  "spawns": [
+    {
+      "id": "cannon_origin",
+      "kind": "player",
+      "zoneId": "zone_table_alcove",
+      "position": [7.0, 1.1, 0.0],
+      "radius": 0.45,
+      "slopeDeg": 0.0
+    },
+    {
+      "id": "crucible_track",
+      "kind": "objective",
+      "zoneId": "zone_table_vault",
+      "position": [7.0, 10.2, 0.0],
+      "radius": 1.2,
+      "slopeDeg": 0.0
+    }
+  ],
+  "props": [
+    {
+      "id": "desk_backdrop_anchor",
+      "assetId": "bg_alchemist_desk",
+      "position": [7.0, 5.5, 0.0],
+      "radius": 6.0,
+      "slopeDeg": 0.0,
+      "scale": [1.0, 1.0, 1.0]
+    }
+  ]
+}
